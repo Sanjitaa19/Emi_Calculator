@@ -1,0 +1,21 @@
+[2026-02-20 11:59:05] Car Loan EMI: 131525.0 | Interest M1: 11875.000000000002 | Principal M1: 119650.0
+[2026-02-20 11:59:10] Home Loan EMI: ₹7,82,826
+[2026-02-20 11:59:19] Home Loan amortization table stored in Excel.
+[2026-05-18 09:18:41] Car Loan EMI: 131525.0 | Interest M1: 11875.000000000002 | Principal M1: 119650.0
+[2026-05-18 09:18:46] Home Loan EMI: ₹7,82,826
+[2026-05-18 09:18:52] Home Loan amortization table stored in Excel.
+[2026-05-18 09:33:21] Car Loan EMI: 131525.0 | Interest M1: 11875.000000000002 | Principal M1: 119650.0
+[2026-05-18 09:33:27] Home Loan EMI: ₹7,82,826
+[2026-05-18 09:33:33] Home Loan amortization table stored in Excel.
+[2026-05-18 10:30:48] Car Loan EMI: 131525.0 | Interest M1: 11875.000000000002 | Principal M1: 119650.0
+[2026-05-18 10:30:53] Home Loan EMI: ₹7,82,826
+[2026-05-18 10:30:58] Home Loan amortization table stored in Excel.
+[2026-05-18 14:10:08] Car Loan EMI: 131525.0 | Interest M1: 11875.000000000002 | Principal M1: 119650.0
+[2026-05-18 14:10:14] Home Loan EMI: ₹7,82,826
+[2026-05-18 14:10:19] Home Loan amortization table stored in Excel.
+[2026-05-19 11:45:01] Car Loan EMI: 131525.0 | Interest M1: 11875.000000000002 | Principal M1: 119650.0
+[2026-05-19 11:45:07] Home Loan EMI: ₹7,82,826
+[2026-05-19 11:45:12] Home Loan amortization table stored in Excel.
+[2026-05-19 12:18:51] Car Loan EMI: 131525.0 | Interest M1: 11875.000000000002 | Principal M1: 119650.0
+[2026-05-19 12:18:56] Home Loan EMI: ₹7,82,826
+[2026-05-19 12:19:02] Home Loan amortization table stored in Excel.
